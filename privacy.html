@@ -14,7 +14,7 @@
     <header class="legal-header">
       <a class="back-link" href="index.html">← Back to Legal</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: November 20, 2026</p>
+      <p class="updated">Effective Date: December 17, 2026</p>
     </header>
 
     <article class="legal-content">
@@ -35,6 +35,11 @@
         subscribers do not receive advertisements within the App.
       </p>
 
+      <p>
+        The App uses RevenueCat to validate and manage in-app purchases and
+        subscriptions, as described in Section 10.
+      </p>
+
       <h2>1. Information We Collect</h2>
 
       <p>
@@ -49,17 +54,19 @@
       </p>
 
       <p>
-        However, third-party advertising services integrated into the App,
-        including Google AdMob, may automatically collect or process
+        However, third-party services integrated into the App, including
+        Google AdMob and RevenueCat, may automatically collect or process
         information such as:
       </p>
 
       <ul>
         <li>Device identifiers, including advertising identifiers where permitted</li>
+        <li>An anonymous, randomly generated app user identifier used for purchase management</li>
+        <li>Purchase and subscription information, such as product, transaction, and renewal status</li>
         <li>IP address and approximate location inferred from network information</li>
         <li>Device model, operating system, and application information</li>
         <li>Advertising interactions, impressions, and performance information</li>
-        <li>Diagnostic and technical information associated with advertising services</li>
+        <li>Diagnostic and technical information associated with these services</li>
         <li>Consent preferences and privacy-related signals</li>
       </ul>
 
@@ -183,8 +190,13 @@
 
       <p>
         Advertising-related data processed by Google is subject to Google's
-        applicable retention and deletion practices. Deleting locally saved
-        App content does not necessarily delete data held by third parties.
+        applicable retention and deletion practices. Purchase records held by
+        RevenueCat are retained as needed to provide purchase validation,
+        restoration, and subscription management, and to meet legal and
+        accounting obligations. Deleting locally saved App content or the App
+        itself does not necessarily delete data held by third parties.
+        You may contact us to request deletion of purchase records associated
+        with your anonymous app user identifier.
       </p>
 
       <h2>9. Sharing Content</h2>
@@ -208,6 +220,26 @@
         The App offers optional auto-renewable subscriptions through Apple's
         App Store. Purchases, billing, subscription management, and payment
         processing are handled by Apple through StoreKit.
+      </p>
+
+      <p>
+        The App uses RevenueCat, Inc. ("RevenueCat") to validate purchases,
+        restore purchases, and determine whether a Premium entitlement is
+        active. To do this, RevenueCat receives an anonymous, randomly
+        generated app user identifier, purchase and transaction information
+        provided by Apple (such as product identifier, purchase date,
+        renewal and expiration status), and basic technical information
+        such as device model, operating system version, App version, and
+        IP address. This information is not linked to your name or
+        contact details.
+      </p>
+
+      <p>
+        For more information, see the
+        <a href="https://www.revenuecat.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          RevenueCat Privacy Policy
+        </a>.
       </p>
 
       <p>
@@ -273,8 +305,10 @@
 
       <p>
         We do not operate a separate third-party behavioral analytics
-        platform for the App. Google AdMob may nevertheless provide
-        advertising measurement and diagnostic information.
+        platform for the App. Google AdMob may provide advertising
+        measurement and diagnostic information, and RevenueCat provides
+        aggregated purchase and subscription metrics. RevenueCat data is
+        not used for advertising or tracking.
       </p>
 
       <p>
@@ -297,7 +331,7 @@
       <p>
         We do not sell your personal information. We do not share your
         voice recordings, processed audio, videos, or text with Google
-        for advertising purposes.
+        or RevenueCat.
       </p>
 
       <h2>12. Internet and External Services</h2>
@@ -310,10 +344,9 @@
 
       <p>
         Internet access may be required to request and display advertisements,
-        obtain advertising consent information, access Apple services such
-        as App Store purchases and subscription restoration, or open
-        external pages such as this Privacy Policy, the Terms of Use,
-        or the App Store.
+        obtain advertising consent information, validate or restore purchases
+        through Apple and RevenueCat, or open external pages such as this
+        Privacy Policy, the Terms of Use, or the App Store.
       </p>
 
       <h2>13. Third-Party and Open-Source Technologies</h2>
@@ -334,8 +367,10 @@
       <p>
         The App also integrates Google Mobile Ads SDK and Google's
         User Messaging Platform SDK for advertising and consent
-        management. These services may communicate with Google's
-        systems and process information as described in this Policy.
+        management, and the RevenueCat SDK for purchase validation and
+        subscription management. These services may communicate with
+        their providers' systems, which may be located in the United States,
+        and process information as described in this Policy.
       </p>
 
       <h2>14. Children's Privacy</h2>
@@ -361,13 +396,14 @@
 
       <p>
         Core user content is processed locally and is not transmitted to
-        a server operated by EEB Consultancy LLC. However, no device,
+        a server operated by EEB Consultancy LLC. Communication with
+        third-party services uses encrypted connections. However, no device,
         network transmission, or storage system can be guaranteed
         to be completely secure.
       </p>
 
       <p>
-        Third-party advertising providers maintain their own security
+        Third-party providers maintain their own security
         measures and data-processing practices.
       </p>
 
@@ -401,7 +437,8 @@
         Privacy rights regarding information processed by third-party
         providers may be exercised through the relevant provider or
         applicable privacy controls. You may also contact us with
-        questions or requests concerning our privacy practices.
+        questions or requests concerning our privacy practices, including
+        deletion of purchase records held by RevenueCat.
       </p>
 
       <h2>17. Changes to This Privacy Policy</h2>
@@ -438,4 +475,3 @@
   </main>
 </body>
 </html>
-```
